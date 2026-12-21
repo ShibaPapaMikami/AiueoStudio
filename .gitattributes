@@ -1,0 +1,5 @@
+*.cmd text eol=crlf
+*.blend binary
+*.npz binary
+*.fbx binary
+*.gif binary
